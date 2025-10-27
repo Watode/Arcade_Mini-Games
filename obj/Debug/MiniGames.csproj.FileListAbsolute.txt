@@ -1,0 +1,14 @@
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\bin\Debug\MiniGames.exe.config
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\bin\Debug\MiniGames.exe
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\bin\Debug\MiniGames.pdb
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.csproj.AssemblyReference.cache
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.Form2.resources
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.Form3.resources
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.Properties.Resources.resources
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.csproj.GenerateResource.cache
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.csproj.CoreCompileInputs.cache
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.exe
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.pdb
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.Form4.resources
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\MiniGames.login.resources
+D:\Watode\headache\SBMP\SEM3\EUP\SLA\MiniGames\obj\Debug\Flappy_Bird.Form5.resources
